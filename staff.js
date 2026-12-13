@@ -7,7 +7,7 @@ window.STAFF_MEMBERS = [
     "country": "España",
     "flag": "es",
     "schedule": "Siempre que puede",
-    "description": "Sesiones de música electrónica de los 2000s, dance, techno y eurodance."
+    "description": "Mezclas en vivo y musica variada segun lo que le pidan."
   },
   {
     "name": "soytureina",
@@ -70,7 +70,7 @@ window.STAFF_MEMBERS = [
     "description": "Programa generos Urbanos y música de actualidad"
   },
   {
-    "name": "NoToy2",
+    "name": "Notoy2",
     "image": "djs/notoy2.webp",
     "role": "Dj",
     "badge": "Dj",
