@@ -56,5 +56,11 @@
     "image": "djs/djivan.webp",
     "country": "España",
     "flag": "es"
+  },
+  "viirus": {
+    "display": "Viirus",
+    "image": "djs/Viirus.webp",
+    "country": "Guyana inglesa",
+    "flag": "gy"
   }
 }

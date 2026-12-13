@@ -80,6 +80,16 @@ window.STAFF_MEMBERS = [
     "description": "Música variada & mezclas en vivo"
   },
   {
+    "name": "Viirus",
+    "image": "djs/viirus.webp",
+    "role": "Dj",
+    "badge": "Dj",
+    "country": "Guyana Inglesa ",
+    "flag": "gy",
+    "schedule": "Siempre que puede",
+    "description": "Club Progressive Sesion"
+  },
+  {
     "name": "NeXusDj",
     "image": "djs/nexusdj.webp",
     "role": "Bot & Dj",
