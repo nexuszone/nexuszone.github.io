@@ -70,6 +70,16 @@ window.STAFF_MEMBERS = [
     "description": "Programa generos Urbanos y música de actualidad"
   },
   {
+    "name": "NoToy2",
+    "image": "djs/notoy2.webp",
+    "role": "Dj",
+    "badge": "Dj",
+    "country": "Ecuador",
+    "flag": "ec",
+    "schedule": "Siempre que puede",
+    "description": "Variado"
+  },
+  {
     "name": "DjIvan",
     "image": "djs/djivan.webp",
     "role": "Dj",

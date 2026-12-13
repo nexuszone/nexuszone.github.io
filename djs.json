@@ -57,6 +57,12 @@
     "country": "España",
     "flag": "es"
   },
+  "NoToy2": {
+    "display": "NoToy2",
+    "image": "djs/notoy2.webp",
+    "country": "Ecuador",
+    "flag": "ec"
+  },
   "viirus": {
     "display": "Viirus",
     "image": "djs/viirus.webp",
