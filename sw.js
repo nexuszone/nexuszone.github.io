@@ -1,5 +1,5 @@
-// NeXus ZonE Radio - Service Worker v1.2.79
-const CACHE_NAME = 'nexuszone-cache-v1.2.79';
+// NeXus ZonE Radio - Service Worker v1.2.80
+const CACHE_NAME = 'nexuszone-cache-v1.2.80';
 const CORE_ASSETS = [
   './',
   './index.html',

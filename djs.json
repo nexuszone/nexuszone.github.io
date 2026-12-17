@@ -40,7 +40,7 @@
     "flag": "co"
   },
   "Caraxs": {
-    "display": "|lu5|0n",
+    "display": "Caraxs",
     "image": "djs/caraxs.webp",
     "country": "El Salvador",
     "flag": "sv"
@@ -57,7 +57,7 @@
     "country": "España",
     "flag": "es"
   },
-  "KeLpY": {
+  "KeLpY_": {
     "display": "KeLpY_",
     "image": "djs/kelpy.webp",
     "country": "México",
