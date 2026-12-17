@@ -80,6 +80,16 @@ window.STAFF_MEMBERS = [
     "description": "Variado"
   },
   {
+    "name": "KeLpY_",
+    "image": "djs/kelpy.webp",
+    "role": "Dj",
+    "badge": "Dj",
+    "country": "México",
+    "flag": "mx",
+    "schedule": "Siempre que puede",
+    "description": "Música variada"
+  },
+  {
     "name": "DjIvan",
     "image": "djs/djivan.webp",
     "role": "Dj",

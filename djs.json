@@ -57,6 +57,12 @@
     "country": "España",
     "flag": "es"
   },
+  "KeLpY": {
+    "display": "KeLpY_",
+    "image": "djs/kelpy.webp",
+    "country": "México",
+    "flag": "mx"
+  },
   "NoToy2": {
     "display": "Notoy2",
     "image": "djs/notoy2.webp",
