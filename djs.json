@@ -33,37 +33,37 @@
     "country": "Argentina",
     "flag": "ar"
   },
-  "Cisne-Negro": {
+  "cisne-negro": {
     "display": "Cisne-Negro",
     "image": "djs/cisnenegro.webp",
     "country": "Colombia",
     "flag": "co"
   },
-  "Caraxs": {
+  "caraxs": {
     "display": "Caraxs",
     "image": "djs/caraxs.webp",
     "country": "El Salvador",
     "flag": "sv"
   },
-  "Amatista": {
+  "amatista": {
     "display": "Amatista",
     "image": "djs/amatista.webp",
     "country": "El Salvador",
     "flag": "sv"
   },
-  "DjIvan": {
+  "djivan": {
     "display": "DjIvan",
     "image": "djs/djivan.webp",
     "country": "España",
     "flag": "es"
   },
-  "KeLpY_": {
+  "kelpy": {
     "display": "KeLpY_",
     "image": "djs/kelpy.webp",
     "country": "México",
     "flag": "mx"
   },
-  "NoToy2": {
+  "notoy2": {
     "display": "Notoy2",
     "image": "djs/notoy2.webp",
     "country": "Ecuador",
